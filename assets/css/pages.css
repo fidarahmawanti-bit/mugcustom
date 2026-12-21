@@ -1,0 +1,249 @@
+/* ==========================================================================
+   Page-Specific Layout Variations
+   ========================================================================== */
+
+/* Hero Split Layout */
+.hero-section {
+  padding-block: 4rem 5rem;
+  background-color: var(--color-cream);
+}
+
+.hero-media-frame {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--color-latte);
+  background-color: var(--color-beige);
+  box-shadow: var(--shadow-soft);
+}
+
+.hero-media-frame img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+/* Decorative warm arch backdrop behind hero visual without overlapping product */
+.hero-visual-wrap {
+  position: relative;
+  padding: 0.75rem;
+}
+
+.hero-visual-wrap::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: var(--color-latte);
+  opacity: 0.85;
+  border-radius: calc(var(--radius-lg) + 8px);
+  transform: translate(12px, 12px);
+  z-index: 0;
+}
+
+.hero-visual-wrap .hero-media-frame {
+  position: relative;
+  z-index: 1;
+}
+
+/* Trust Strip */
+.trust-strip {
+  background-color: var(--color-beige);
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+  padding-block: 1.75rem;
+}
+
+.trust-strip .icon-box-mug {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+}
+
+.trust-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.875rem;
+}
+
+.trust-item-title {
+  font-weight: 700;
+  color: var(--color-espresso);
+  font-size: 0.96875rem;
+  margin-bottom: 0.15rem;
+}
+
+.trust-item-desc {
+  font-size: 0.875rem;
+  color: var(--color-muted);
+  margin-bottom: 0;
+  line-height: 1.45;
+}
+
+/* Portfolio Masonry / Grid */
+.portfolio-trigger {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+}
+
+.portfolio-trigger:hover .portfolio-zoom-hint {
+  opacity: 1;
+}
+
+.portfolio-thumb-wrap {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  background-color: var(--color-beige);
+}
+
+.portfolio-thumb-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 240ms ease;
+}
+
+.portfolio-trigger:hover .portfolio-thumb-wrap img {
+  transform: scale(1.03);
+}
+
+.portfolio-zoom-hint {
+  position: absolute;
+  right: 0.75rem;
+  bottom: 0.75rem;
+  background-color: rgba(73, 58, 52, 0.9);
+  color: var(--color-surface);
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  opacity: 0;
+  transition: opacity var(--transition-fast);
+}
+
+/* Package Detail Sticky Summary */
+.detail-gallery-frame {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-beige);
+}
+
+.detail-gallery-frame img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.detail-summary-box {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1.75rem;
+}
+
+/* Blog Featured & Article Body */
+.featured-article-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.featured-article-media {
+  height: 100%;
+  min-height: 280px;
+  background-color: var(--color-beige);
+}
+
+.featured-article-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.article-prose {
+  max-width: 72ch;
+}
+
+.article-prose h2 {
+  margin-top: 2.5rem;
+  margin-bottom: 0.875rem;
+  font-size: clamp(1.5rem, 2.4vw, 2rem);
+}
+
+.article-prose h3 {
+  margin-top: 1.75rem;
+  margin-bottom: 0.625rem;
+  font-size: 1.25rem;
+}
+
+.article-prose ul,
+.article-prose ol {
+  margin-bottom: 1.25rem;
+  padding-left: 1.35rem;
+}
+
+.article-prose li {
+  margin-bottom: 0.5rem;
+}
+
+.toc-box {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1.25rem 1.5rem;
+}
+
+.toc-box ol {
+  margin-bottom: 0;
+  padding-left: 1.25rem;
+}
+
+.toc-box li + li {
+  margin-top: 0.35rem;
+}
+
+/* Article Bottom Author Profile */
+.author-box-mug {
+  margin-top: 2.5rem;
+  padding: 1.5rem;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-left: 4px solid var(--color-mocha);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.author-avatar-mug {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  flex-shrink: 0;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-beige);
+  padding: 4px;
+}
+
+/* Closing CTA Banner (Dark Cocoa) */
+.cta-banner {
+  background-color: var(--color-brown);
+  color: var(--color-cream);
+  border: 1px solid var(--color-taupe);
+  border-radius: var(--radius-lg);
+  padding: 3.5rem 2.5rem;
+}
+
+.cta-banner h2 {
+  color: var(--color-cream);
+}
+
+.cta-banner p {
+  color: var(--color-beige);
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Logo MugKu">
+  <rect x="1.5" y="1.5" width="61" height="61" rx="15" fill="#947565" stroke="#D7BDB2" stroke-width="2.5"/>
+  <path d="M18 22h22v19a9 9 0 0 1-9 9H27a9 9 0 0 1-9-9V22Z" fill="#F9F6F2"/>
+  <path d="M40 25h4a5.5 5.5 0 0 1 0 11h-4" fill="none" stroke="#F9F6F2" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M25 14c0 2.5 2.5 3.5 2.5 5.5M32.5 14c0 2.5 2.5 3.5 2.5 5.5" fill="none" stroke="#EADFD7" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

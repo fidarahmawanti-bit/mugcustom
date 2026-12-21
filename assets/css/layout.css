@@ -1,0 +1,370 @@
+/* ==========================================================================
+   Layout System: Container, Sections, Header, Footer
+   ========================================================================== */
+
+.container-mug {
+  width: 100%;
+  max-width: var(--container-width);
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+
+.section-pad {
+  padding-block: 5.5rem;
+}
+
+.section-pad-sm {
+  padding-block: 3.5rem;
+}
+
+.section-cream {
+  background-color: var(--color-cream);
+}
+
+.section-beige {
+  background-color: var(--color-beige);
+}
+
+.section-surface {
+  background-color: var(--color-cream);
+}
+
+.section-espresso {
+  background-color: var(--color-espresso);
+  color: var(--color-cream);
+}
+
+.section-coffee {
+  background: linear-gradient(135deg, var(--color-beige) 0%, var(--color-latte) 100%);
+  color: var(--color-brown);
+}
+
+.section-coffee .eyebrow-label {
+  color: var(--color-brown);
+}
+
+.section-coffee .eyebrow-label::before {
+  background-color: var(--color-mocha);
+}
+
+.section-coffee > .container-mug > div > h2,
+.section-coffee > .container-mug > h2 {
+  color: var(--color-brown);
+}
+
+.section-coffee > .container-mug > div > p {
+  color: var(--color-brown);
+}
+
+.section-brown {
+  background-color: var(--color-brown);
+  color: var(--color-cream);
+}
+
+.section-espresso h2,
+.section-espresso h3,
+.section-brown h2,
+.section-brown h3 {
+  color: var(--color-cream);
+}
+
+/* Header & Navigation (Soft Neutral Luxury Cream Header) */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+  background-color: var(--color-cream);
+  border-bottom: 1px solid var(--color-border);
+  transition: box-shadow var(--transition-fast), background-color var(--transition-fast);
+}
+
+.site-header.is-scrolled {
+  background-color: var(--color-surface);
+  box-shadow: 0 8px 24px rgba(73, 58, 52, 0.08);
+}
+
+.navbar-mug {
+  min-height: 80px;
+  padding-block: 0.75rem;
+}
+
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
+  text-decoration: none;
+  color: var(--color-brown);
+}
+
+.brand-mark:hover {
+  color: var(--color-brown);
+}
+
+.brand-logo-svg {
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+}
+
+.brand-wordmark {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.brand-tagline-mini {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 0.6875rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  margin-top: 2px;
+}
+
+.nav-link-mug {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.5rem 0.875rem;
+  min-height: 44px;
+  font-weight: 500;
+  font-size: 0.96875rem;
+  color: var(--color-brown);
+  text-decoration: none;
+  border-radius: var(--radius-sm);
+}
+
+.nav-link-mug:hover,
+.nav-link-mug:focus-visible,
+.nav-link-mug.is-active {
+  color: var(--color-brown);
+  background-color: var(--color-beige);
+}
+
+.site-header .btn-nav-wa {
+  background-color: var(--color-mocha);
+  color: var(--color-surface);
+  border-color: var(--color-mocha);
+}
+
+.site-header .btn-nav-wa:hover,
+.site-header .btn-nav-wa:focus-visible {
+  background-color: var(--color-brown);
+  border-color: var(--color-brown);
+  color: var(--color-surface);
+}
+
+.offcanvas-mug .nav-link-mug {
+  color: var(--color-brown);
+}
+
+.offcanvas-mug .nav-link-mug:hover,
+.offcanvas-mug .nav-link-mug:focus-visible,
+.offcanvas-mug .nav-link-mug.is-active {
+  color: var(--color-brown);
+  background-color: var(--color-beige);
+}
+
+.nav-link-mug.is-active {
+  font-weight: 600;
+}
+
+.nav-link-mug.dropdown-toggle::after {
+  display: none;
+}
+
+/* Paket Dropdown Menu Panel */
+.dropdown-menu-mug {
+  min-width: 320px;
+  padding: 0.625rem;
+  margin-top: 0.5rem !important;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-soft);
+}
+
+.dropdown-item-mug {
+  display: block;
+  padding: 0.65rem 0.875rem;
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  color: var(--color-espresso);
+  transition: background-color var(--transition-fast);
+}
+
+.dropdown-item-mug:hover,
+.dropdown-item-mug:focus-visible,
+.dropdown-item-mug.is-active {
+  background-color: var(--color-cream);
+  color: var(--color-espresso);
+}
+
+.dropdown-item-title {
+  display: block;
+  font-weight: 600;
+  font-size: 0.95rem;
+  line-height: 1.3;
+}
+
+.dropdown-item-desc {
+  display: block;
+  font-size: 0.8125rem;
+  color: var(--color-muted);
+  margin-top: 0.15rem;
+  line-height: 1.35;
+}
+
+.dropdown-divider-mug {
+  border-top: 1px solid var(--color-border);
+  margin: 0.375rem 0.5rem;
+}
+
+.dropdown-caret {
+  width: 14px;
+  height: 14px;
+  transition: transform var(--transition-fast);
+}
+
+.nav-link-mug[aria-expanded="true"] .dropdown-caret {
+  transform: rotate(180deg);
+}
+
+/* Mobile Hamburger & Offcanvas Drawer */
+.navbar-toggler-mug {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0.5rem;
+  border: 1px solid var(--color-taupe);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-beige);
+  color: var(--color-brown);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.offcanvas-mug {
+  background-color: var(--color-cream);
+  color: var(--color-brown);
+  border-left: 1px solid var(--color-border);
+  max-width: 360px;
+}
+
+.offcanvas-mug .offcanvas-header {
+  border-bottom: 1px solid var(--color-border);
+  padding: 1rem 1.25rem;
+}
+
+.mobile-submenu-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 48px;
+  padding: 0.625rem 0.875rem;
+  background: transparent;
+  border: 0;
+  border-radius: var(--radius-sm);
+  color: var(--color-brown);
+  font-weight: 500;
+  font-size: 1rem;
+  text-align: left;
+}
+
+.mobile-submenu-btn:hover,
+.mobile-submenu-btn[aria-expanded="true"] {
+  background-color: var(--color-beige);
+  color: var(--color-brown);
+}
+
+.mobile-submenu-btn[aria-expanded="true"] .dropdown-caret {
+  transform: rotate(180deg);
+}
+
+.mobile-submenu-list {
+  padding-left: 0.75rem;
+  margin-top: 0.25rem;
+  border-left: 2px solid var(--color-border);
+}
+
+/* Footer (Dark Cocoa) */
+.site-footer {
+  background-color: var(--color-brown);
+  color: var(--color-cream);
+  padding-top: 4.5rem;
+  padding-bottom: 2.5rem;
+}
+
+.footer-heading {
+  font-family: var(--font-body);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-latte);
+  margin-bottom: 1rem;
+}
+
+.footer-link {
+  display: inline-block;
+  padding-block: 0.3rem;
+  color: var(--color-beige);
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.footer-link:hover,
+.footer-link:focus-visible {
+  color: var(--color-surface);
+  text-decoration: underline;
+}
+
+.footer-text {
+  color: var(--color-beige);
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.footer-bottom {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(215, 189, 178, 0.28);
+  color: var(--color-beige);
+  font-size: 0.875rem;
+}
+
+/* Back to Top Button */
+.back-to-top-btn {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 1020;
+  width: 46px;
+  height: 46px;
+  border-radius: 999px;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  color: var(--color-espresso);
+  box-shadow: var(--shadow-soft);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(8px);
+  transition: opacity var(--transition-fast), visibility var(--transition-fast), transform var(--transition-fast), background-color var(--transition-fast);
+}
+
+.back-to-top-btn.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.back-to-top-btn:hover {
+  background-color: var(--color-beige);
+}

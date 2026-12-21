@@ -1,0 +1,58 @@
+/* ==========================================================================
+   Responsive Adjustments across Mobile, Tablet, and Desktop Breakpoints
+   ========================================================================== */
+
+@media (max-width: 991.98px) {
+  .section-pad {
+    padding-block: 4rem;
+  }
+
+  .hero-section {
+    padding-block: 2.5rem 3.5rem;
+  }
+
+  .hero-visual-wrap::before {
+    transform: translate(8px, 8px);
+  }
+
+  .cta-banner {
+    padding: 2.5rem 1.5rem;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .section-pad {
+    padding-block: 3.5rem;
+  }
+
+  .navbar-mug {
+    min-height: 72px;
+  }
+
+  .card-mug-body {
+    padding: 1.25rem;
+  }
+
+  .detail-summary-box {
+    padding: 1.25rem;
+  }
+
+  /* Responsive spec cards fallback helper for wide comparison tables */
+  .comparison-table-desktop {
+    display: none;
+  }
+
+  .comparison-cards-mobile {
+    display: block;
+  }
+}
+
+@media (min-width: 768px) {
+  .comparison-table-desktop {
+    display: block;
+  }
+
+  .comparison-cards-mobile {
+    display: none;
+  }
+}
