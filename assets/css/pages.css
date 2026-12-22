@@ -247,3 +247,184 @@
 .cta-banner p {
   color: var(--color-beige);
 }
+
+/* Formatted Spec Article Typography & Components (Uniform Mobile & Desktop) */
+.article-spec-page {
+  font-family: var(--font-body);
+  font-size: 12pt;
+  line-height: 1.5;
+  color: var(--color-brown);
+}
+
+.article-spec-page h1 {
+  font-family: var(--font-heading);
+  font-size: 18pt;
+  line-height: 1.5;
+  margin-top: 0;
+  margin-bottom: 6pt;
+}
+
+.article-spec-page h2,
+.article-spec-page .article-prose h2 {
+  font-family: var(--font-heading);
+  font-size: 16pt;
+  line-height: 1.5;
+  margin-top: 1.75rem;
+  margin-bottom: 6pt;
+}
+
+.article-spec-page h3,
+.article-spec-page .article-prose h3 {
+  font-family: var(--font-heading);
+  font-size: 14pt;
+  line-height: 1.5;
+  margin-top: 1.25rem;
+  margin-bottom: 6pt;
+}
+
+.article-spec-page p,
+.article-spec-page .article-prose p,
+.article-spec-page .article-prose li,
+.article-spec-page .article-prose td,
+.article-spec-page .article-prose th {
+  font-family: var(--font-body);
+  font-size: 12pt;
+  line-height: 1.5;
+  margin-bottom: 6pt;
+}
+
+.article-spec-page .toc-box h2,
+.article-spec-page aside.col-lg-4 h2 {
+  margin-top: 0;
+}
+
+.article-spec-page .author-box-mug h3 {
+  margin-top: 0;
+}
+
+.article-spec-page .article-prose ul,
+.article-spec-page .article-prose ol {
+  margin-bottom: 6pt;
+}
+
+.article-spec-page .toc-box h2 {
+  font-family: var(--font-heading);
+  font-size: 16pt;
+  line-height: 1.5;
+  margin-top: 0;
+  margin-bottom: 6pt;
+}
+
+.article-spec-page .toc-box li {
+  font-family: var(--font-body);
+  font-size: 12pt;
+  line-height: 1.5;
+  margin-bottom: 6pt;
+}
+
+.article-spec-page .author-box-mug h2 {
+  font-family: var(--font-heading);
+  font-size: 14pt;
+  line-height: 1.5;
+  margin-top: 0;
+  margin-bottom: 6pt;
+}
+
+.article-spec-page .author-box-mug p {
+  font-size: 12pt;
+  line-height: 1.5;
+  margin-bottom: 6pt;
+}
+
+.article-blockquote-lead {
+  background-color: var(--color-beige);
+  border: 1px solid var(--color-border);
+  border-left: 4px solid var(--color-mocha);
+  border-radius: var(--radius-sm);
+  padding: 1rem 1.25rem;
+  margin: 0 0 6pt 0;
+  color: var(--color-brown);
+}
+
+.article-blockquote-lead p {
+  margin-bottom: 0 !important;
+}
+
+.baca-juga-box {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-left: 4px solid var(--color-mocha);
+  border-radius: var(--radius-sm);
+  padding: 1rem 1.25rem;
+  margin: 1.25rem 0;
+  font-size: 12pt;
+  line-height: 1.5;
+}
+
+.baca-juga-box p {
+  margin-bottom: 0 !important;
+}
+
+.brief-code-box {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 1rem 1.25rem;
+  margin-bottom: 6pt;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 10.5pt;
+  line-height: 1.5;
+  color: var(--color-brown);
+  overflow-x: auto;
+  white-space: pre;
+}
+
+.article-img-figure {
+  margin: 1rem 0 1.25rem 0;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+}
+
+.article-img-wrap {
+  position: relative;
+  display: block;
+  width: 100%;
+  background-color: var(--color-beige);
+}
+
+.article-img-wrap img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.article-img-stamp {
+  position: absolute;
+  left: 50%;
+  bottom: 10px;
+  transform: translateX(-50%);
+  background-color: rgba(73, 58, 52, 0.78);
+  color: var(--color-surface);
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  padding: 0.22rem 0.75rem;
+  border-radius: 999px;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.article-img-caption {
+  text-align: center;
+  padding: 0.75rem 1rem;
+  background-color: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+  color: var(--color-muted);
+  font-family: var(--font-body);
+  font-size: 12pt;
+  line-height: 1.5;
+  margin-bottom: 0;
+}
